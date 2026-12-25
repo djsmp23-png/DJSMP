@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DJSMP | اطلاعات سرور</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;background:#101318;color:#f1f3f5;font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+    main{width:min(720px,92%);margin:55px auto}
+    header,section{background:#191e26;border:1px solid #2a323e;border-radius:14px;padding:22px;margin-bottom:18px}
+    h1{margin:0;color:#55e6a5;font-size:32px}
+    h2{margin:0 0 12px;color:#55e6a5;font-size:20px}
+    .sub{color:#aab4c0;margin:4px 0 0}
+    .ip{direction:ltr;text-align:center;font-size:22px;font-weight:bold;background:#101318;border:1px dashed #55e6a5;border-radius:10px;padding:12px;overflow-wrap:anywhere}
+    .version{direction:ltr;display:inline-block;background:#252e39;padding:3px 12px;border-radius:7px}
+    ol{padding-right:22px;margin:0}
+    li{padding:3px 0}
+    footer{text-align:center;color:#8793a1;font-size:13px;padding:8px}
+    button{display:block;margin:12px auto 0;background:#55e6a5;color:#101318;border:0;border-radius:8px;padding:9px 18px;font-weight:bold;font-size:14px}
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>DJSMP</h1>
+      <p class="sub">SMP • PvP | به سرور ما خوش آمدید</p>
+    </header>
+
+    <section>
+      <h2>آی‌پی سرور</h2>
+      <div class="ip" id="server-ip">djsmpp.pfmc.ir</div>
+      <button onclick="navigator.clipboard.writeText(document.getElementById('server-ip').innerText).then(()=>this.innerText='کپی شد!').catch(()=>this.innerText='کپی خودکار در دسترس نیست')">کپی آی‌پی</button>
+    </section>
+
+    <section>
+      <h2>نسخه سرور</h2>
+      <p>نسخه پیشنهادی برای ورود: <span class="version">1.21.11</span></p>
+      <p class="sub">نوع سرور: Paper | Java Edition</p>
+    </section>
+
+    <section>
+      <h2>قوانین سرور</h2>
+      <ol>
+        <li>به همه بازیکنان احترام بگذارید.</li>
+        <li>استفاده از چیت، هک و کلاینت‌های غیرمجاز ممنوع است.</li>
+        <li>از باگ‌ها و مشکلات سرور سوءاستفاده نکنید.</li>
+        <li>تبلیغ سرورها و لینک‌های نامرتبط ممنوع است.</li>
+        <li>توهین، تهدید و آزار بازیکنان ممنوع است.</li>
+        <li>اسپم و ارسال پیام‌های تکراری در چت ممنوع است.</li>
+        <li>تصمیم نهایی درباره مجازات تخلف‌ها با مدیریت سرور است.</li>
+      </ol>
+    </section>
+
+    <footer>© DJSMP — تمام حقوق محفوظ است.</footer>
+  </main>
+</body>
+</html>
